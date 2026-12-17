@@ -11,7 +11,7 @@ tags:
   - philosophy
 ---
 
-*Reflections on [Alexandr Wang](https://en.wikipedia.org/wiki/Alexandr_Wang)’s “Superintelligence is Arriving”*
+*Reflections on [Alexandr Wang](https://en.wikipedia.org/wiki/Alexandr_Wang)’s “[Superintelligence is Arriving](https://x.com/alexandr_wang/status/2124636606959345776)”*
 
 <!-- more -->
 
