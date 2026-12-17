@@ -15,6 +15,8 @@ tags:
 
 <!-- more -->
 
+[中文版 →](BeyondSuperintelligenceZH.md)
+
 ## 1. Superintelligence Is Not the Final Turning Point
 
 In his article on [superintelligence](https://en.wikipedia.org/wiki/Superintelligence), Alexandr Wang expresses concerns about [recursive AI self-improvement](https://en.wikipedia.org/wiki/Recursive_self-improvement) and the possibility of humanity losing control. As artificial intelligence becomes capable of participating in its own research, design, and improvement, the pace of its development may gradually exceed humanity's capacity for direct participation and intervention. This raises an important question: when human beings are no longer indispensable participants in the development of intelligence and material production, will humanity also lose control over its own destiny?
