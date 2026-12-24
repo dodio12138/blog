@@ -15,9 +15,27 @@ theme:
   favicon: images/favicon.png
   features:
     - navigation.tabs
+nav:
+  - index.md
+  - AboutMe.md
+  - Writing:
+      - writing/index.md
+# 还没有内容，先不放进菜单；有内容后加到上面的 nav
+not_in_nav: |
+  /Creative.md
+  /Development.md
 plugins:
   - blog:
+      blog_dir: writing
       post_url_format: "{slug}"
+  # 文章原来在 /blog/blog/…，已经发出去的旧链接跳到新地址
+  - redirects:
+      redirect_maps:
+        blog/index.md: writing/index.md
+        blog/beyond-superintelligence.md: writing/posts/BeyondSuperintelligence.md
+        blog/beyond-superintelligence-zh.md: writing/posts/BeyondSuperintelligenceZH.md
+        blog/open-source--free-project-archive.md: writing/posts/OpenSourceSoftwareArchive.md
+        blog/野餐工具箱.md: writing/posts/PicnicBasket.md
 extra:
   social:
     - icon: fontawesome/brands/github

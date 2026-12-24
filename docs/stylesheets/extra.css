@@ -19,3 +19,146 @@ body {
 .md-post__action {
   display: none;
 }
+
+/* ---------- About Me：角色卡 + 索引 ---------- */
+
+.about {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.md-typeset .about h1 {
+  margin: 0 0 .2em;
+  color: var(--md-default-fg-color);
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+.md-typeset .about-lead {
+  margin: 0;
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.about-flight {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.4rem 0;
+  overflow: visible;
+}
+
+.about-flight path {
+  fill: none;
+  stroke: var(--md-primary-fg-color);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.about-flight .start {
+  fill: var(--md-default-bg-color);
+  stroke: var(--md-primary-fg-color);
+  stroke-width: 1.5;
+}
+
+.about-flight .end {
+  fill: var(--md-accent-fg-color);
+}
+
+/* 沿用原来角色卡的深灰横条 */
+.md-typeset .about h2 {
+  margin: 2.2rem 0 1rem;
+  padding: .3rem;
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.about-meters span {
+  display: inline-block;
+  margin-right: 1.4em;
+  white-space: nowrap;
+}
+
+.md-typeset .about dl,
+.md-typeset .about dd {
+  margin: 0;
+}
+
+.about-row {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 0 1.2rem;
+  padding: .7rem 0;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.about-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.about-row dt {
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.md-typeset .about-row dd p {
+  margin: 0;
+}
+
+.md-typeset .about-row ul {
+  margin: .25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .about-row ul li {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.about-row li span {
+  color: var(--md-default-fg-color--light);
+}
+
+.about-row li span::before {
+  content: "— ";
+}
+
+.about-tools > div {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 0 1.2rem;
+  padding: .15rem 0;
+}
+
+.about-tools dt {
+  font-style: italic;
+}
+
+.md-typeset .about-badges {
+  line-height: 1;
+}
+
+.about-badges img {
+  margin: 0 .1rem .2rem 0;
+}
+
+@media (max-width: 44em) {
+  .about-row,
+  .about-tools > div {
+    grid-template-columns: 1fr;
+  }
+
+  .about-tools > div {
+    padding: .35rem 0;
+  }
+}
