@@ -224,3 +224,65 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ---------- 双语文章：标题下的开关，滚过标题后换到顶栏 ---------- */
+
+.md-typeset .lang-switch {
+  margin: -.8rem 0 1.6rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.lang-switch i {
+  margin: 0 .5em;
+  color: var(--md-default-fg-color--lighter);
+}
+
+.lang-switch [aria-current] {
+  color: var(--md-default-fg-color);
+}
+
+.lang-top {
+  display: none;
+  flex-shrink: 0;
+  padding: .4rem .6rem;
+  font-size: .75rem;
+}
+
+.md-header__title--active ~ .lang-top {
+  display: block;
+}
+
+.lang-top:hover {
+  opacity: .7;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: .18s;
+}
+
+/* 列表里两种语言各有一条，只显示选中的那条，另一种语言的标题跟在下面 */
+
+.md-post:has(.post-alt--en) {
+  display: none;
+}
+
+[data-read="zh"] .md-post:has(.post-alt--en) {
+  display: block;
+}
+
+[data-read="zh"] .md-post:has(.post-alt--zh) {
+  display: none;
+}
+
+.md-typeset .post-alt {
+  margin: -.7rem 0 1rem;
+}
+
+.md-typeset .post-alt a {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .post-alt a:hover {
+  color: var(--md-accent-fg-color);
+}

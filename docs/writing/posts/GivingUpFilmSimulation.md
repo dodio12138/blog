@@ -3,6 +3,7 @@ draft: false
 date: 2026-12-29
 title: "Why I Finally Gave Up on Film Simulation"
 slug: why-i-gave-up-on-film-simulation
+translation: GivingUpFilmSimulationZH.md
 categories:
   - essays
 tags:
@@ -14,8 +15,6 @@ tags:
 A while ago, I set out to build a camera that would simulate film as faithfully as possible, starting from the physics.
 
 <!-- more -->
-
-[中文版 →](GivingUpFilmSimulationZH.md)
 
 The idea was simple. Film forms an image according to known physical and chemical laws. Describe those laws precisely enough, get the parameters right, bring enough computing power, and in theory you can recreate a real photograph on film in the digital world.
 

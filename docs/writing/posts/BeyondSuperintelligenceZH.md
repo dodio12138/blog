@@ -17,8 +17,6 @@ tags:
 
 <!-- more -->
 
-[English version →](BeyondSuperintelligence.md)
-
 ## 一、超级智能并不是机器发展的最终分水岭
 
 Alexandr Wang 在其关于[超级智能](https://zh.wikipedia.org/zh-cn/超智能)的文章中表达了对人工智能[递归自我改进](https://zh.wikipedia.org/zh-cn/遞迴式自我改善)以及人类可能丧失控制权的担忧。当人工智能能够参与自身的研究、设计与改进时，智能的发展速度可能逐渐超出人类直接参与和干预的能力。这也引出了一个值得讨论的问题：当人类不再是智能发展与物质生产过程中不可替代的参与者时，人类是否也将失去对自身命运的掌控？

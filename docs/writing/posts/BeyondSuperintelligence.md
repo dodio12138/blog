@@ -3,6 +3,7 @@ draft: false
 date: 2026-12-17
 title: "Beyond Superintelligence: Autonomy and Subjectivity of Machines"
 slug: beyond-superintelligence
+translation: BeyondSuperintelligenceZH.md
 categories:
   - essays
 tags:
@@ -14,8 +15,6 @@ tags:
 *Reflections on [Alexandr Wang](https://en.wikipedia.org/wiki/Alexandr_Wang)’s “[Superintelligence is Arriving](https://x.com/alexandr_wang/status/2124636606959345776)”*
 
 <!-- more -->
-
-[中文版 →](BeyondSuperintelligenceZH.md)
 
 ## 1. Superintelligence Is Not the Final Turning Point
 

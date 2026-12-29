@@ -36,6 +36,9 @@ plugins:
         blog/beyond-superintelligence-zh.md: writing/posts/BeyondSuperintelligenceZH.md
         blog/open-source--free-project-archive.md: writing/posts/OpenSourceSoftwareArchive.md
         blog/野餐工具箱.md: writing/posts/PicnicBasket.md
+# 双语文章的开关和列表合并，写法见文件开头
+hooks:
+  - hooks/bilingual.py
 markdown_extensions:
   # 截图拼组：<figure class="shots shots-3" markdown> 里写普通的图片
   - attr_list
@@ -72,3 +75,4 @@ extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - javascripts/math.js
+  - javascripts/bilingual.js
