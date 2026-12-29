@@ -36,6 +36,13 @@ plugins:
         blog/beyond-superintelligence-zh.md: writing/posts/BeyondSuperintelligenceZH.md
         blog/open-source--free-project-archive.md: writing/posts/OpenSourceSoftwareArchive.md
         blog/野餐工具箱.md: writing/posts/PicnicBasket.md
+markdown_extensions:
+  # 截图拼组：<figure class="shots shots-3" markdown> 里写普通的图片
+  - attr_list
+  - md_in_html
+  # 文章里的公式：$…$ 和 $$…$$，由 javascripts/math.js 画出来
+  - pymdownx.arithmatex:
+      generic: true
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -63,3 +70,5 @@ extra:
 copyright: There's nothing left here. Copyright &copy; 2023-2026 Levy Zhang
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - javascripts/math.js

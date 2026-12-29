@@ -162,3 +162,65 @@ body {
     padding: .35rem 0;
   }
 }
+
+/* ---------- 公式：太长时在自己的框里横向滚动，不撑宽页面 ---------- */
+
+.md-typeset div.arithmatex {
+  margin: 1em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.md-typeset .arithmatex .katex-display {
+  margin: 0;
+  padding: .3em 0;
+}
+
+/* ---------- 截图拼组：shots-2/3/4 是一排几张，窄屏四张换成两排 ---------- */
+
+.md-typeset .shots {
+  display: block;
+  width: auto;
+  max-width: none;
+  margin: 1.6em 0;
+}
+
+.md-typeset .shots p {
+  display: grid;
+  gap: .6rem;
+  justify-content: center;
+  margin: 0;
+}
+
+.md-typeset .shots-1 p { grid-template-columns: minmax(0, 24rem); }
+.md-typeset .shots-2 p { grid-template-columns: repeat(2, minmax(0, 13rem)); }
+.md-typeset .shots-3 p { grid-template-columns: repeat(3, minmax(0, 13rem)); }
+.md-typeset .shots-4 p { grid-template-columns: repeat(4, minmax(0, 13rem)); }
+
+.md-typeset .shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  aspect-ratio: 828 / 1792;
+  border-radius: .5rem;
+}
+
+.md-typeset .shots-1 img {
+  aspect-ratio: 828 / 1234;
+}
+
+.md-typeset .shots figcaption {
+  max-width: none;
+  margin: .7em 0 0;
+}
+
+@media (max-width: 44em) {
+  .md-typeset .shots p {
+    gap: .4rem;
+  }
+
+  .md-typeset .shots-4 p {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
